@@ -1,0 +1,18 @@
+# IDE
+.idea/
+
+# Maven / Java build
+target/
+out/
+build/
+
+# Java artifacts
+*.class
+*.jar
+*.war
+
+# Logs
+*.log
+
+# OS
+.DS_Store
